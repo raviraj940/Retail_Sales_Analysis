@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Retail Sales Data Analysis
 
 A beginner-friendly Data Analytics project built with Python, Pandas, NumPy, Matplotlib, Seaborn, and Jupyter Notebook to analyze retail sales data.
@@ -58,3 +59,6 @@ Retail_Sales_Analysis/
 
 - All analysis, charts, and recommendations will be generated strictly from the actual dataset columns and values.
 - If any required column is missing from the dataset, that limitation will be documented explicitly rather than inventing data.
+=======
+# Retail_Sales_Analysis
+>>>>>>> 4bf3b640c2ffaeb963e28b8414bc5c92e8aab36f
