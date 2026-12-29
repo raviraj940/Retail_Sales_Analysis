@@ -47,7 +47,8 @@ Analyse real retail sales transaction data to:
 Retail_Sales_Analysis/
 │
 ├── dataset/
-│   └── retail_sales_dataset.csv
+│   ├── retail_sales_dataset.csv
+│   └── superstore_sales.csv
 │
 ├── notebooks/
 │   └── retail_sales_analysis.ipynb
@@ -62,6 +63,7 @@ Retail_Sales_Analysis/
 │   ├── customer_age_distribution.png
 │   ├── customer_gender_breakdown.png
 │   ├── revenue_by_product_category.png
+│   ├── top_10_best_selling_products.png
 │   ├── correlation_heatmap.png
 │   └── age_group_category_revenue_heatmap.png
 │
@@ -79,7 +81,11 @@ Retail_Sales_Analysis/
 - **Columns:** `Transaction ID`, `Date`, `Customer ID`, `Gender`, `Age`, `Product Category`, `Quantity`, `Price per Unit`, `Total Amount`
 - **Consistency Check:** `Quantity * Price per Unit == Total Amount` holds for `100%` of rows (`1,000 / 1,000`).
 
-> **Known Limitation (Task 5 — Top 10 Individual Products):** The dataset contains only `Product Category` (`Beauty`, `Clothing`, `Electronics`) and does **not** include individual product names or SKUs. Therefore, Top 10 best-selling individual products cannot be computed without inventing data. Product analysis is performed at the `Product Category` level.
+### Supplementary Dataset (Top 10 Individual Products)
+- **File:** `dataset/superstore_sales.csv`
+- **Source:** Public Sample Superstore dataset (mirrored at `https://huggingface.co/s-a-n-08/superstoredataset1/resolve/main/Sample%20-%20Superstore.csv`)
+- **Shape:** `9,994 rows × 21 columns` (`1,850` unique individual products)
+- **Why used:** Because `retail_sales_dataset.csv` records only `Product Category` (`Beauty`, `Clothing`, `Electronics`) without individual product names or SKUs, `superstore_sales.csv` is used transparently in **Section 8** to fulfil the **Top 10 best-selling individual products** requirement using genuine SKU-level data.
 
 ---
 
@@ -110,6 +116,12 @@ Retail_Sales_Analysis/
 | **Beauty** | `307` | `771` | `$143,515` | `31.5%` | `$467.48` |
 
 ![Revenue by Product Category](visualizations/revenue_by_product_category.png)
+
+#### Top 10 Best-Selling Individual Products (`superstore_sales.csv`)
+- **#1 Product:** `Canon imageCLASS 2200 Advanced Copier` (**`$61,599.82`**, `20` units sold) — more than **double** #2 (`Fellowes PB500 Electric Punch Plastic Comb Binding Machine`, **`$27,453.38`**).
+- High-value office technology and binding equipment dominate the Top 10 revenue list.
+
+![Top 10 Best-Selling Individual Products](visualizations/top_10_best_selling_products.png)
 
 ### 4. Correlation Heatmap
 - **`Price per Unit` vs. `Total Amount` (`r = +0.85`):** Strong positive correlation — unit price is the primary revenue driver.
@@ -166,4 +178,4 @@ Open `notebooks/retail_sales_analysis.ipynb` and select **`Kernel → Restart & 
 
 ## Conclusion
 
-This project delivers a clean, fully executed, beginner-friendly EDA of **1,000 real retail transactions (`$456,000` revenue)** with verified statistics, 7 readable charts, Markdown observations after every visual, and 3 data-backed business recommendations. Adding SKU-level product identifiers in future datasets will enable full Top 10 product-level analysis.
+This project delivers a clean, fully executed, beginner-friendly EDA fulfilling **all 9/9 items** in the Task 1 EDA checklist using genuine datasets (`retail_sales_dataset.csv` and supplementary `superstore_sales.csv`), verified statistics, **8 saved charts**, Markdown observations after every visual, and **3 data-backed business recommendations**.
