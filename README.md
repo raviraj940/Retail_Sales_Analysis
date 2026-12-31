@@ -2,6 +2,8 @@
 
 An end-to-end **Exploratory Data Analysis (EDA)** project built with Python, Pandas, NumPy, Matplotlib, Seaborn, and Jupyter Notebook to analyse retail sales transactions, customer demographics, product category performance, numerical correlations, and actionable business insights.
 
+![Executive Summary Dashboard](visualizations/executive_summary_dashboard.png)
+
 ---
 
 ## Key Metrics Snapshot
@@ -58,6 +60,7 @@ Retail_Sales_Analysis/
 │   └── exercise-trend.ipynb
 │
 ├── visualizations/
+│   ├── executive_summary_dashboard.png
 │   ├── monthly_sales_trend.png
 │   ├── quarterly_sales_trend.png
 │   ├── customer_age_distribution.png
