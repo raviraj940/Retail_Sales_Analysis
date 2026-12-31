@@ -155,17 +155,15 @@ Retail_Sales_Analysis/
 ### Option 1: Jupyter Notebook (PowerShell)
 
 ```powershell
-# 1. Open the project folder
-cd "c:\Users\HP\OneDrive\Desktop\Retail_Sales_Analysis"
 
-# 2. Create and activate virtual environment (first time only if .venv does not exist)
+# 1. Create and activate virtual environment (first time only if .venv does not exist)
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 
-# 3. Install dependencies
+# 2. Install dependencies
 pip install -r requirements.txt
 
-# 4. Launch Jupyter Notebook
+# 3. Launch Jupyter Notebook
 jupyter notebook
 ```
 
